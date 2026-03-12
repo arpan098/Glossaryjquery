@@ -1,0 +1,30 @@
+*,
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #333;
+  min-height: 100vh;
+}
+
+.section-center {
+  margin: 0 auto;
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+  max-width: 35rem;
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: 3rem 2rem;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
